@@ -2,12 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
 import { useState } from "react";
-import { CheckCircle2, LogOut, Pencil, Plus, ShieldAlert } from "lucide-react";
+import { CheckCircle2, Download, LogOut, Pencil, Plus, ShieldAlert } from "lucide-react";
 import { LovableMark } from "@lovable.dev/cloud-auth-js/react";
 import { supabase } from "@/integrations/supabase/client";
 import { lovable } from "@/integrations/lovable/index";
 import { deleteFestival, listFestivals, upsertFestival } from "@/lib/festivals.functions";
-import type { Festival } from "@/lib/festival-types";
+import { formatFestivalsSeedJson, type Festival } from "@/lib/festival-types";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -125,6 +125,18 @@ function AdminPage() {
     } finally {
       setSaving(false);
     }
+  };
+
+  const handleExportJson = () => {
+    const json = formatFestivalsSeedJson(festivalsQuery.data ?? []);
+    const blob = new Blob([json], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = "festivals.json";
+    link.click();
+    URL.revokeObjectURL(url);
+    toast("Exported festivals.json");
   };
 
   if (!sessionReady) {
@@ -294,10 +306,22 @@ function AdminPage() {
                 </button>
               ))}
             </div>
-            <Button size="sm" onClick={() => setEditing("new")} className="rounded-xl">
-              <Plus className="mr-1.5 h-4 w-4" />
-              Add festival
-            </Button>
+            <div className="flex items-center gap-2">
+              <Button
+                size="sm"
+                variant="outline"
+                onClick={handleExportJson}
+                disabled={allFestivals.length === 0}
+                className="rounded-xl"
+              >
+                <Download className="mr-1.5 h-4 w-4" />
+                Export JSON
+              </Button>
+              <Button size="sm" onClick={() => setEditing("new")} className="rounded-xl">
+                <Plus className="mr-1.5 h-4 w-4" />
+                Add festival
+              </Button>
+            </div>
           </div>
 
           <div className="space-y-2">

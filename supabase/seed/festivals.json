@@ -1,0 +1,1265 @@
+[
+  {
+    "slug": "panchak",
+    "name_en": "Panchak",
+    "name_or": "ପଞ୍ଚୁକ",
+    "start_date": "2026-11-21",
+    "end_date": "2026-11-24",
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": "Final sacred days of Kartika ending on Kartika Purnima",
+    "season": "Kartika",
+    "one_line_meaning": "The five most sacred days of Kartika, kept with quiet devotion and pure vegetarian meals.",
+    "explanation": "Panchak (Panchuka) marks the closing, holiest days of the month of Kartika. Even families who cannot observe the entire month of Kartika fast or eat strictly vegetarian during Panchak, waking early for bath, lighting lamps before Tulsi, and turning the mind toward Lord Jagannath.",
+    "steps": [
+      "Wake early, bathe before sunrise if possible, and offer water to the Tulsi plant.",
+      "Draw a small jhoti chita or muruja pattern near the Tulsi chaura and doorway.",
+      "Keep the kitchen strictly vegetarian (habisha-style, without onion or garlic if you wish).",
+      "Light a ghee or sesame oil lamp in the evening and recite a short prayer or bhajan."
+    ],
+    "checklist": [
+      "Fresh flowers and tulsi leaves",
+      "Ghee or sesame oil and cotton wicks",
+      "Incense sticks (dhupa)",
+      "Rice paste or muruja powder",
+      "Simple vegetarian groceries (moong dal, pumpkin, raw banana, rice)"
+    ],
+    "food_ideas": [
+      {
+        "name": "Habisha Dalma",
+        "note": "Gentle moong dal simmered with raw banana, elephant apple (ouu), and ghee, without onion or garlic."
+      },
+      {
+        "name": "Kanika",
+        "note": "Fragrant lightly sweet rice cooked with ghee, cloves, cinnamon, and cashews."
+      },
+      {
+        "name": "Khiri",
+        "note": "Slow-cooked rice pudding offered as prasad."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 1
+  },
+  {
+    "slug": "bada-osha",
+    "name_en": "Bada Osha",
+    "name_or": "ବଡ଼ ଓଷା",
+    "start_date": "2026-11-23",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Kartika",
+    "one_line_meaning": "A day of quiet fasting and devotion to Lord Shiva (Dhabaleswar) during Panchak.",
+    "explanation": "Observed on Kartika Shukla Chaturdashi during Panchak, Bada Osha is dedicated to Lord Shiva, especially as Baba Dhabaleswar on the Mahanadi river island. Families keep a peaceful fast through the day and offer Gaja pithas in the evening.",
+    "steps": [
+      "Bathe early and offer water, bel leaves, and white flowers to Lord Shiva.",
+      "Observe a simple fast during the day (fruits or light vegetarian food as your family prefers).",
+      "Prepare or arrange Gaja (sweet fried dough) for the evening offering.",
+      "Light a lamp at dusk, offer bhoga to Shiva, and break the fast gently after evening puja."
+    ],
+    "checklist": [
+      "Bel leaves (bilwa patra) and white flowers",
+      "Raw milk and clean water for offering",
+      "Diya, ghee, and incense",
+      "Ingredients for Gaja or store-bought prasad"
+    ],
+    "food_ideas": [
+      {
+        "name": "Gaja",
+        "note": "Crisp, syrup-glazed flour pastries traditionally offered at Dhabaleswar on Bada Osha."
+      },
+      {
+        "name": "Sabudana or Fruits",
+        "note": "Light daytime fare for those keeping a partial fast."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 2
+  },
+  {
+    "slug": "kartika-purnima",
+    "name_en": "Kartika Purnima",
+    "name_or": "କାର୍ତ୍ତିକ ପୂର୍ଣ୍ଣିମା",
+    "start_date": "2026-11-24",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Kartika",
+    "one_line_meaning": "Floating tiny boats at dawn to remember Odisha's ancient mariners and close the sacred month of Kartika.",
+    "explanation": "Kartika Purnima (Boita Bandana) is one of Odisha's most beloved mornings. Before sunrise, Odias gather by rivers, ponds, or even a bowl of water at home to float small boats made of banana bark or paper, singing \"Aa Ka Ma Boi\" in memory of the Sadhabas who once sailed to Southeast Asia.",
+    "steps": [
+      "Wake before sunrise and assemble a small boita (boat) with a diya, betel leaf, areca nut, and flowers.",
+      "Float the boat in a river, pond, or clean water basin at home while singing 'Aa Ka Ma Boi, Pana Gua Thoi'.",
+      "Offer prayers at the Tulsi chaura and visit a Jagannath or Shiva temple if nearby.",
+      "Share a warm vegetarian lunch with family to mark the peaceful close of Kartika."
+    ],
+    "checklist": [
+      "Small banana-bark or paper boat (boita)",
+      "Betel leaf (pana), areca nut (gua), and a coin",
+      "Small diya with ghee or oil wick",
+      "Marigold or hibiscus flowers",
+      "Incense sticks"
+    ],
+    "food_ideas": [
+      {
+        "name": "Chhena Poda or Khiri",
+        "note": "Sweet prasad shared after morning puja."
+      },
+      {
+        "name": "Habisha Meal",
+        "note": "Traditional sattvic lunch of rice, dalma, and santula to conclude Kartika."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 3
+  },
+  {
+    "slug": "chhadakhai",
+    "name_en": "Chhadakhai",
+    "name_or": "ଛାଡ଼ଖାଇ",
+    "start_date": "2026-11-25",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Kartika",
+    "one_line_meaning": "A joyful family feast the morning after Kartika Purnima, welcoming back everyday foods.",
+    "explanation": "Chhadakhai literally means \"letting go of restraint.\" After a month of vegetarian simplicity during Kartika, Odia households wake up early to cook a celebratory feast — traditionally fish, mutton, or favourite comfort dishes — bringing everyone around the table.",
+    "steps": [
+      "Start the morning with a short thank-you prayer at the home altar.",
+      "Shop early for fresh ingredients — fish, mutton, or your family's favourite celebratory vegetarian dishes.",
+      "Cook slowly and eat together as a family, sharing dishes with neighbours or friends."
+    ],
+    "checklist": [
+      "Fresh fish, mutton, or celebratory veg ingredients",
+      "Mustard oil and whole spices",
+      "Basmati or aromatic rice",
+      "Ingredients for a sweet dessert or dahi"
+    ],
+    "food_ideas": [
+      {
+        "name": "Mansa Kasa",
+        "note": "Slow-braised Odia mutton curry with potatoes and warm spices."
+      },
+      {
+        "name": "Macha Besara",
+        "note": "Fish simmered in a tangy mustard-garlic gravy."
+      },
+      {
+        "name": "Dahi Baigana & Khechedi",
+        "note": "Beloved vegetarian sides for every table."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 4
+  },
+  {
+    "slug": "prathamastami",
+    "name_en": "Prathamastami",
+    "name_or": "ପ୍ରଥମାଷ୍ଟମୀ",
+    "start_date": "2026-12-01",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Margashira",
+    "one_line_meaning": "Honouring the eldest child of the family with new clothes, blessings, and turmeric-leaf Enduri Pitha.",
+    "explanation": "Prathamastami is a deeply tender Odia festival celebrating the firstborn child (Podhuan) of every family. Traditionally, the maternal uncle sends new clothes and gifts, the mother performs an aarti for the eldest child's long life and wisdom, and the whole home fills with the unmistakable aroma of steamed Enduri Pitha wrapped in fresh turmeric leaves.",
+    "steps": [
+      "Start with a morning bath; the eldest child wears new clothes gifted by family (traditionally the maternal uncle).",
+      "Place a small wooden seat (pidha) decorated with jhoti chita and light a lamp.",
+      "Elders apply sandalwood and sindoor tilak, perform aarti with a brass plate of rice, dub grass, and diya, and bless the eldest child.",
+      "Offer freshly steamed Enduri Pitha to Goddess Shashthi and Lord Jagannath before sharing it warm with everyone."
+    ],
+    "checklist": [
+      "New clothes for the eldest child",
+      "Fresh turmeric leaves (haladi patra) for Enduri Pitha",
+      "Rice, black gram (biri), coconut, and jaggery",
+      "Brass aarti plate, diya, dub grass, and raw rice",
+      "Sandalwood paste and flowers"
+    ],
+    "food_ideas": [
+      {
+        "name": "Enduri Pitha",
+        "note": "Fermented rice-and-urad batter stuffed with sweet coconut-jaggery, steamed inside fragrant turmeric leaves."
+      },
+      {
+        "name": "Dalma",
+        "note": "Hearty Odia dal with winter vegetables, served right alongside hot Enduri Pitha."
+      },
+      {
+        "name": "Manda Pitha",
+        "note": "Steamed rice dumplings if turmeric leaves aren't available nearby."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 5
+  },
+  {
+    "slug": "manabasa-gurubara",
+    "name_en": "Manabasa Gurubara",
+    "name_or": "ମାଣବସା ଗୁରୁବାର",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-24",
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": 4,
+    "recurrence_note": "Every Thursday from 3 Dec to 24 Dec (3, 10, 17, 24 Dec)",
+    "season": "Margashira",
+    "one_line_meaning": "Welcoming Goddess Lakshmi on every Thursday of Margashira with jhoti chita, fresh paddy, and warmth.",
+    "explanation": "Manabasa Gurubara is celebrated on every Thursday of the auspicious month of Margashira. Homes are cleaned with care, white rice-paste jhoti chita — including tiny footprints of Maa Lakshmi — is drawn from the front threshold to the puja room, and a mana (traditional grain measure) filled with paddy is worshipped while reading the Lakshmi Purana.",
+    "steps": [
+      "Clean the home on Wednesday evening and draw white jhoti chita lotus patterns and Lakshmi footprints at the entrance.",
+      "On Thursday morning, bathe early and set up a clean pidha with a mana or bowl filled with rice/paddy, a betel nut, and flowers.",
+      "Light a lamp and offer freshly cooked vegetarian food and pithas to Maa Lakshmi.",
+      "Read or listen to the Odia Lakshmi Purana together — a story cherished for its message of dignity and equality."
+    ],
+    "checklist": [
+      "Rice paste (pithau) for jhoti chita",
+      "Mana or brass bowl filled with raw rice or paddy",
+      "Lakshmi Purana book or audio",
+      "Fresh flowers, tulsi, and mango leaves",
+      "Ghee diya, incense, and ingredients for morning pitha"
+    ],
+    "food_ideas": [
+      {
+        "name": "Manda Pitha",
+        "note": "Soft steamed rice-flour dumplings filled with spiced coconut and jaggery."
+      },
+      {
+        "name": "Khechedi & Dalma",
+        "note": "Warm, ghee-scented rice-and-lentil offering cooked without onion or garlic."
+      },
+      {
+        "name": "Poda Pitha or Chakuli",
+        "note": "Prepared on the final Thursday (Sesa Gurubara) as a special offering."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 6
+  },
+  {
+    "slug": "makar-sankranti",
+    "name_en": "Makar Sankranti",
+    "name_or": "ମକର ସଂକ୍ରାନ୍ତି",
+    "start_date": "2027-01-14",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Winter & Spring",
+    "one_line_meaning": "Welcoming the sun's northward journey with sweet Makara Chaula, new harvest rice, and friendships.",
+    "explanation": "Makar Sankranti marks the transition of the sun into Capricorn (Makara) and the arrival of longer, brighter days. In Odisha, newly harvested rice is mixed raw with banana, coconut, jaggery, sugarcane, milk, and black pepper into Makara Chaula, offered to the Sun God and Jagannath, and shared with loved ones — sometimes even sealing lifelong \"Makara\" friendships.",
+    "steps": [
+      "Wake early, bathe, and offer water (arghya) facing the morning sun.",
+      "Prepare Makara Chaula with newly harvested or raw soaked rice, grated coconut, ripe banana, jaggery, chhena, and a pinch of pepper.",
+      "Offer Makara Chaula at the home shrine before tasting.",
+      "Share bowls of Makara Chaula with family, neighbours, and friends."
+    ],
+    "checklist": [
+      "Raw rice (soaked overnight) or puffed rice",
+      "Grated fresh coconut, ripe banana, and jaggery",
+      "Chhena (fresh cottage cheese) and milk",
+      "Sugarcane pieces, sesame seeds, and black pepper",
+      "Flowers and diya for morning prayer"
+    ],
+    "food_ideas": [
+      {
+        "name": "Makara Chaula",
+        "note": "Uncooked soaked rice tossed with coconut, jaggery, banana, chhena, and ginger — the signature dish of the day."
+      },
+      {
+        "name": "Til Laddu (Rasi Ladu)",
+        "note": "Warm sesame and jaggery bites for winter energy."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 7
+  },
+  {
+    "slug": "samba-dasami",
+    "name_en": "Samba Dasami",
+    "name_or": "ଶାମ୍ବ ଦଶମୀ",
+    "start_date": "2027-01-18",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Winter & Spring",
+    "one_line_meaning": "A mother's prayer to the Sun God for her children's health, celebrated with three offerings through the day.",
+    "explanation": "Named after Samba, Lord Krishna's son who was cured by praying to Surya, Samba Dasami is a warm, food-filled day of gratitude to the Sun God. Mothers wake before dawn to cook special dishes for sunrise, noon, and sunset offerings, praying for the wellbeing of their children and family.",
+    "steps": [
+      "At sunrise, offer khichdi, puris, or pithas facing the rising sun.",
+      "At midday, prepare a rich seasonal vegetable curry (Ghadaghada Tarkari) and offer it as the noon bhoga.",
+      "At sunset, light a lamp and offer sweet pithas like Makara or Manda Pitha.",
+      "Read the Samba Dasami brata katha if your family keeps the story."
+    ],
+    "checklist": [
+      "Seasonal winter vegetables for Ghadaghada Tarkari",
+      "Rice, moong dal, and jaggery for pithas",
+      "Copper vessel for Surya arghya",
+      "Ghee diya, incense, and fresh flowers"
+    ],
+    "food_ideas": [
+      {
+        "name": "Ghadaghada Tarkari",
+        "note": "A comforting winter medley of root vegetables, greens, and mild spices."
+      },
+      {
+        "name": "Poda Pitha & Manda Pitha",
+        "note": "Traditional sweet rice pithas offered at sunrise and sunset."
+      },
+      {
+        "name": "Chakuli & Khiri",
+        "note": "Soft rice crepes paired with creamy kheer."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 8
+  },
+  {
+    "slug": "saraswati-puja",
+    "name_en": "Saraswati Puja",
+    "name_or": "ସରସ୍ୱତୀ ପୂଜା",
+    "start_date": "2027-02-11",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Winter & Spring",
+    "one_line_meaning": "Honouring Maa Saraswati — learning, music, and curiosity — on Basanta Panchami.",
+    "explanation": "Celebrated on Basanta Panchami as spring gently arrives, Saraswati Puja honours the goddess of wisdom, art, and music. Students and creative minds place their books, notebooks, pens, or instruments beside Maa Saraswati, wear shades of yellow or white, and offer seasonal jujube (barakoli) and prasad.",
+    "steps": [
+      "Bathe early and wear yellow, cream, or clean festive attire.",
+      "Place a few books, a pen, or a musical instrument respectfully near the altar.",
+      "Offer yellow flowers, seasonal fruits (especially barakoli if available), and light a lamp.",
+      "Pause from rushing through work for a quiet moment of gratitude for learning."
+    ],
+    "checklist": [
+      "Yellow or white flowers (marigold, jasmine)",
+      "A book, notebook, pen, or instrument for blessing",
+      "Fruits (barakoli, banana, apple) and sweets",
+      "Diya, incense, and sandalwood paste"
+    ],
+    "food_ideas": [
+      {
+        "name": "Khichdi & Khatta",
+        "note": "Simple festive lunch served in homes and schools across Odisha."
+      },
+      {
+        "name": "Boondi & Rasagola",
+        "note": "Classic prasad sweets shared after pushpanjali."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 9
+  },
+  {
+    "slug": "maha-shivaratri",
+    "name_en": "Maha Shivaratri",
+    "name_or": "ମହା ଶିବରାତ୍ରି",
+    "start_date": "2027-03-06",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Winter & Spring",
+    "one_line_meaning": "A quiet night of lamps, fasting, and watching for the Mahadeepa to be raised.",
+    "explanation": "Known affectionately in Odisha as Jagara, Maha Shivaratri is a night of stillness and devotion to Lord Shiva. Families fast during the day, light rows of earthen lamps in the evening, and stay awake with bhajans until the Mahadeepa (great lamp) is lifted atop the temple — breaking the fast with prasad afterward.",
+    "steps": [
+      "Bathe early and offer water, milk, and bel leaves to Lord Shiva.",
+      "Keep a peaceful fast through the day (fruits and water, or whatever feels gentle for your health).",
+      "In the evening, light a ghee lamp (jagara dipa) at home or visit a nearby Shiva temple.",
+      "Listen to Shiva stotrams or Odia bhajans and break your fast gently after evening puja or Mahadeepa darshan."
+    ],
+    "checklist": [
+      "Bel leaves (bilwa patra) and white flowers",
+      "Earthen diyas, ghee, and cotton wicks",
+      "Raw milk, honey, and clean water",
+      "Fruits, coconut, and prasad for breaking the fast"
+    ],
+    "food_ideas": [
+      {
+        "name": "Fruits & Chhena",
+        "note": "Light sattvic offerings eaten after raising the lamp."
+      },
+      {
+        "name": "Kora Khai or Khiri",
+        "note": "Sweet prasad shared with family after puja."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 10
+  },
+  {
+    "slug": "dola-purnima",
+    "name_en": "Dola Purnima",
+    "name_or": "ଦୋଳ ପୂର୍ଣ୍ଣିମା",
+    "start_date": "2027-03-22",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Winter & Spring",
+    "one_line_meaning": "Spring full moon when Radha and Krishna are carried on decorated swings and the new Odia panji is read.",
+    "explanation": "Dola Purnima is Odisha's joyful five-day spring festival culminating on the full moon of Phalguna. Idols of Radha and Krishna (Dola Gobinda) are carried in colourful palanquins (bimana) from home to home, greeted with abira (herbal colour) and bhoga, and the new year's panji is traditionally read before Lord Jagannath.",
+    "steps": [
+      "Offer a pinch of pink or red abira (gulal) at the feet of Radha-Krishna and Lord Jagannath.",
+      "Offer sweet bhoga — khaja, fruits, or khiri — at the home altar.",
+      "Touch elders' feet with a gentle dab of abira for their blessings.",
+      "Enjoy the calm full-moon evening before the playful colours of Holi the next day."
+    ],
+    "checklist": [
+      "Gentle herbal abira (gulal)",
+      "Flowers and tulsi leaves",
+      "Sweets or fruits for bhoga",
+      "Diya and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Khaja & Malpua",
+        "note": "Festive sweets offered to Dola Gobinda."
+      },
+      {
+        "name": "Pana",
+        "note": "Cool spiced drink as spring warmth begins."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 11
+  },
+  {
+    "slug": "holi",
+    "name_en": "Holi",
+    "name_or": "ହୋଲି",
+    "start_date": "2027-03-23",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Winter & Spring",
+    "one_line_meaning": "A bright morning of spring colours, laughter, and sweet treats shared with everyone.",
+    "explanation": "Following Dola Purnima, Holi fills Odia streets and courtyards with colour, warmth, and music. It is a day to let go of old grudges, greet elders with abira at their feet, play gently with friends, and gather around a plate of sweets and cool drinks.",
+    "steps": [
+      "Begin by offering a touch of colour to the deities at home and seeking elders' blessings.",
+      "Play with skin-safe herbal colours with family and friends.",
+      "Wash up, dress in fresh clothes, and welcome visitors with sweets and cool pana."
+    ],
+    "checklist": [
+      "Natural/herbal gulal colours",
+      "Coconut oil (for skin and hair before playing)",
+      "Sweets and snacks for guests",
+      "Ingredients for cool thandai or pana"
+    ],
+    "food_ideas": [
+      {
+        "name": "Malpua & Gujiya",
+        "note": "Crisp, syrup-dipped festive treats."
+      },
+      {
+        "name": "Dahi Bara Aloo Dum",
+        "note": "A favourite Odia afternoon snack after playing Holi."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 12
+  },
+  {
+    "slug": "maha-vishuba-sankranti",
+    "name_en": "Maha Vishuba Sankranti (Pana Sankranti)",
+    "name_or": "ମହା ବିଷୁବ ସଂକ୍ରାନ୍ତି (ପଣା ସଂକ୍ରାନ୍ତି)",
+    "start_date": "2026-04-14",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Summer & Ratha",
+    "one_line_meaning": "The Odia New Year — welcoming summer with sweet Bela Pana and a cool water pot hung above the Tulsi plant.",
+    "explanation": "Maha Vishuba Sankranti, lovingly called Pana Sankranti, is the traditional Odia New Year. To welcome the summer heat with kindness, families hang a small earthen pot with a tiny hole (Basundhara Theki) over the Tulsi plant so water drips gently all month, and prepare Bela Pana — a fragrant wood-apple drink shared with everyone.",
+    "steps": [
+      "Bathe early and offer prayers for a peaceful, kind new year ahead.",
+      "Tie a small earthen pot with a tiny drip hole above the Tulsi plant to keep it cool through summer (if you have a garden).",
+      "Prepare Bela Pana with ripe wood-apple pulp, chhena, grated coconut, banana, jaggery, milk, and crushed black pepper.",
+      "Offer the pana at the shrine first, then share tall glasses with family and neighbours."
+    ],
+    "checklist": [
+      "Ripe wood-apple (bela) or mango/banana if abroad",
+      "Chhena, grated coconut, milk, and jaggery",
+      "Black pepper and cardamom",
+      "Small earthen pot (theki) for Tulsi",
+      "Flowers and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Bela Pana",
+        "note": "Cooling Odia wood-apple drink enriched with chhena, coconut, banana, and black pepper."
+      },
+      {
+        "name": "Chhatua Pana",
+        "note": "Roasted gram-flour drink mixed with curd, banana, and jaggery."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 13
+  },
+  {
+    "slug": "savitri-amabasya",
+    "name_en": "Savitri Amabasya",
+    "name_or": "ସାବିତ୍ରୀ ଅମାବାସ୍ୟା",
+    "start_date": "2026-05-16",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Summer & Ratha",
+    "one_line_meaning": "A day of quiet devotion, summer fruits, and prayers for a partner's long life and wellbeing.",
+    "explanation": "Inspired by the story of Savitri's steadfast love and wit, married Odia women observe Savitri Brata on Jyeshtha Amabasya. Homes fill with the scent of ripe summer mangoes, jackfruit, and bananas, new sarees and bangles are worn, and the Savitri Brata katha is read together in a calm, affectionate spirit.",
+    "steps": [
+      "Bathe early and wear fresh festive attire and bangles.",
+      "Arrange a puja plate with seasonal summer fruits (mango, banana, jackfruit, palm fruit), wet soaked chana, flowers, and vermilion.",
+      "Read or listen to the Savitri Brata story and offer prayers.",
+      "Share the fruit prasad and a simple vegetarian meal with family."
+    ],
+    "checklist": [
+      "Seasonal summer fruits (mango, banana, jackfruit)",
+      "Soaked kala chana and sprouts",
+      "Fresh flowers, sindoor, and bangles",
+      "Savitri Brata book or audio",
+      "Ghee diya and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Summer Fruit Prasad",
+        "note": "Ripe mangoes, jackfruit, bananas, and soaked chana offered and shared."
+      },
+      {
+        "name": "Pana & Light Vegetarian Lunch",
+        "note": "Cooling afternoon meal after the brata."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 14
+  },
+  {
+    "slug": "raja-parba",
+    "name_en": "Raja Parba",
+    "name_or": "ରଜ ପର୍ବ",
+    "start_date": "2026-06-14",
+    "end_date": "2026-06-16",
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": "Three days: Pahili Raja (14 Jun), Raja Sankranti (15 Jun), Basi Raja (16 Jun)",
+    "season": "Summer & Ratha",
+    "one_line_meaning": "Odisha's three-day celebration of the Earth, monsoon's arrival, and womanhood — with swings, rest, and Poda Pitha.",
+    "explanation": "Raja is uniquely Odia and deeply poetic. Over three days — Pahili Raja, Raja Sankranti, and Basi Raja — Mother Earth (Bhudevi) is believed to rest before the monsoon rains. Girls and women take a joyful break from chores, dress up, apply alta, sing folk songs on decorated swings (Raja Doli), eat sweet Raja Pana, and slice warm Poda Pitha.",
+    "steps": [
+      "On Sajabaja (the evening before), prepare Poda Pitha batter and tidy the house so everyone can truly rest during Raja.",
+      "Wear new clothes, apply alta or henna if you like, and pause from heavy housework.",
+      "Enjoy slices of slow-baked Poda Pitha, sweet Raja Pana, and indoor games like cards or ludo with family.",
+      "On the fourth morning (Basumata Gadhua), offer a gentle thank-you prayer to Mother Earth."
+    ],
+    "checklist": [
+      "Ingredients for Poda Pitha (rice, urad dal, coconut, jaggery, cardamom)",
+      "Sweet Raja Pana (betel leaves, gulkand, fennel, sweet coconut)",
+      "Alta and festive clothes",
+      "Deck of cards or board games for family afternoons"
+    ],
+    "food_ideas": [
+      {
+        "name": "Poda Pitha",
+        "note": "Caramelised slow-baked rice and jaggery cake studded with coconut pieces and cashews."
+      },
+      {
+        "name": "Raja Pana",
+        "note": "Fragrant sweet betel leaf filled with gulkand, fennel, and clove."
+      },
+      {
+        "name": "Chakuli & Manda Pitha",
+        "note": "Soft rice pithas eaten warm across all three mornings."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 15
+  },
+  {
+    "slug": "debasnana-purnima",
+    "name_en": "Debasnana Purnima",
+    "name_or": "ଦେବସ୍ନାନ ପୂର୍ଣ୍ଣିମା",
+    "start_date": "2026-06-29",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Summer & Ratha",
+    "one_line_meaning": "The ceremonial sacred bath of Lord Jagannath, Balabhadra, and Subhadra before Ratha Yatra.",
+    "explanation": "On the full moon of Jyeshtha, the sibling deities of Puri are bathed with 108 pots of fragrant sacred water on the Snana Bedi, and later dressed in the majestic Gajanana (elephant) Besha. Afterward, the deities are said to catch a mild fever and rest in Anasara for fifteen days until Ratha Yatra.",
+    "steps": [
+      "Offer a simple morning prayer and water to Lord Jagannath at home.",
+      "Watch or follow the live Snana Purnima ritual and Hati Besha darshan from Puri if you wish.",
+      "Offer seasonal fruits or sweet prasad and listen to Jagannath bhajans."
+    ],
+    "checklist": [
+      "Fresh flowers and tulsi leaves",
+      "Sandalwood paste and camphor",
+      "Seasonal fruits or khiri for bhoga",
+      "Diya and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Pana & Fruits",
+        "note": "Light summer prasad offered during Snana Purnima."
+      },
+      {
+        "name": "Khichdi & Dalma",
+        "note": "Simple temple-inspired vegetarian lunch."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 16
+  },
+  {
+    "slug": "ratha-yatra",
+    "name_en": "Ratha Yatra",
+    "name_or": "ରଥ ଯାତ୍ରା",
+    "start_date": "2026-07-16",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Summer & Ratha",
+    "one_line_meaning": "Lord Jagannath, Balabhadra, and Subhadra step out of the temple on grand chariots to meet everyone.",
+    "explanation": "Ratha Yatra is the heart of Odia devotion — the day the Lord of the Universe leaves the sanctum so that anyone, anywhere, can see Him face to face on the Grand Road (Bada Danda). Even far from Puri, Odia homes light lamps, cook simple bhoga, and watch the chariots roll with a quiet \"Jai Jagannath.\"",
+    "steps": [
+      "Bathe early, light a ghee lamp before Lord Jagannath, and offer tulsi leaves and flowers.",
+      "Watch the Pahandi and chariot pulling from Puri with family, or join a local community Ratha Yatra.",
+      "Prepare a simple sattvic offering — khichdi, dalma, or sweet pitha — and share it as prasad.",
+      "Call parents or grandparents to wish them a joyful Ratha Yatra."
+    ],
+    "checklist": [
+      "Tulsi leaves and marigold/hibiscus flowers",
+      "Ghee diya, camphor, and incense",
+      "Ingredients for khichdi, dalma, or sweet prasad",
+      "Sandalwood paste"
+    ],
+    "food_ideas": [
+      {
+        "name": "Khechedi & Dalma",
+        "note": "Temple-style ghee rice-lentil khichdi paired with vegetable dalma."
+      },
+      {
+        "name": "Poda Pitha & Khiri",
+        "note": "Sweet prasad shared after watching the chariots roll."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 17
+  },
+  {
+    "slug": "bahuda-yatra",
+    "name_en": "Bahuda Yatra",
+    "name_or": "ବାହୁଡ଼ା ଯାତ୍ରା",
+    "start_date": "2026-07-24",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Summer & Ratha",
+    "one_line_meaning": "The joyful return journey of Lord Jagannath, Balabhadra, and Subhadra from Gundicha Temple to Srimandir.",
+    "explanation": "Nine days after Ratha Yatra, Bahuda Yatra marks the sibling deities' return home to Srimandir. On the way back, the chariots pause lovingly at Mausi Maa Temple, where Lord Jagannath is offered his favourite Poda Pitha — a tender reminder of family warmth.",
+    "steps": [
+      "Light a morning lamp and offer a prayer of gratitude for the homecoming.",
+      "Prepare or enjoy a slice of Poda Pitha in honour of the Mausi Maa Temple stop.",
+      "Follow the return procession and evening bhajans."
+    ],
+    "checklist": [
+      "Tulsi leaves and flowers",
+      "Diya and incense",
+      "Poda Pitha or simple sweet prasad"
+    ],
+    "food_ideas": [
+      {
+        "name": "Poda Pitha",
+        "note": "Offered to Lord Jagannath at Mausi Maa Temple during Bahuda Yatra."
+      },
+      {
+        "name": "Kanika & Dalma",
+        "note": "Warm celebratory vegetarian meal."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 18
+  },
+  {
+    "slug": "chitalagi-amabasya",
+    "name_en": "Chitalagi Amabasya",
+    "name_or": "ଚିତାଲାଗି ଅମାବାସ୍ୟା",
+    "start_date": "2026-08-12",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "Monsoon thanksgiving with soft steamed Chitau Pitha and offerings to nature and Lord Jagannath.",
+    "explanation": "Also known as Chitau Amabasya, this monsoon festival marks the day golden and silver ornamental marks (chita) are restored to the foreheads of the Puri deities after Ratha Yatra. In Odia homes, soft rice-and-coconut Chitau Pitha is steamed in clay or covered pans, and a portion is affectionately left for snails and creatures of the rain-soaked earth.",
+    "steps": [
+      "Soak rice and grind a smooth batter with fresh grated coconut.",
+      "Steam Chitau Pitha in a covered pan until soft and lightly lacy.",
+      "Offer the first pithas at the home altar to Lord Jagannath.",
+      "Serve warm Chitau Pitha with dalma, jaggery, or spicy ghuguni."
+    ],
+    "checklist": [
+      "Raw rice and fresh grated coconut",
+      "Pinch of salt and jaggery or milk",
+      "Covered pan or tawa with lid",
+      "Flowers and diya for offering"
+    ],
+    "food_ideas": [
+      {
+        "name": "Chitau Pitha",
+        "note": "Pillow-soft steamed rice and coconut pancakes — the signature dish of the day."
+      },
+      {
+        "name": "Dalma or Ghuguni",
+        "note": "Savory pairings for warm Chitau Pitha."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 19
+  },
+  {
+    "slug": "baladev-janma-rakshya-bandhan",
+    "name_en": "Baladev Janma & Rakshya Bandhan",
+    "name_or": "ବଳଦେବ ଜନ୍ମ ଓ ରାକ୍ଷୀ ପୂର୍ଣ୍ଣିମା",
+    "start_date": "2026-08-27",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "Celebrating Lord Balabhadra's birthday, Odisha's farmers (Gamha Purnima), and the bond between siblings.",
+    "explanation": "Shravana Purnima holds two warm celebrations in Odisha: Gamha Purnima (the birthday of Lord Balabhadra, patron of agriculture, when cows are bathed and fed pithas) and Rakshya Bandhan, when sisters tie a sacred rakhi thread around their brothers' wrists — or siblings tie threads for one another — with sweets and blessings.",
+    "steps": [
+      "Offer prayers and fresh Manda or Enduri Pitha to Lord Balabhadra and Lord Jagannath.",
+      "Prepare an aarti thali with rakhi, roli/sandalwood, raw rice, diya, and sweets.",
+      "Tie the rakhi, perform aarti, and share sweets and warm wishes (or hop on a video call if siblings live abroad).",
+      "Remember and thank those who grow our food."
+    ],
+    "checklist": [
+      "Rakhi threads",
+      "Roli, sandalwood paste, and raw rice",
+      "Sweets (rasagola, chhena poda, or homemade pitha)",
+      "Aarti plate and diya"
+    ],
+    "food_ideas": [
+      {
+        "name": "Manda Pitha",
+        "note": "Steamed sweet coconut dumplings traditionally made on Gamha Purnima."
+      },
+      {
+        "name": "Chhena Poda & Rasagola",
+        "note": "Classic Odia sweets for Rakhi."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 20
+  },
+  {
+    "slug": "khudurukuni-osha",
+    "name_en": "Khudurukuni (Bhalukuni) Osha",
+    "name_or": "ଖୁଦୁରୁକୁଣୀ (ଭାଲୁକୁଣୀ) ଓଷା",
+    "start_date": "2026-08-30",
+    "end_date": "2026-09-20",
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": 0,
+    "recurrence_note": "Every Sunday from 30 Aug to 20 Sep",
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "A tender Sunday fast for Maa Mangala, praying for the safety and happiness of brothers.",
+    "explanation": "Observed on every Sunday of the month of Bhadraba, Khudurukuni Osha remembers Ta'apoi, the youngest sister of seven merchant brothers, whose quiet faith in Maa Mangala brought her safely through hardship. Young women gather morning flowers, weave garlands, offer khuda bhaja (roasted broken rice), and sing the Ta'apoi story together.",
+    "steps": [
+      "Wake early on Sunday morning to gather fresh flowers (especially hibiscus and marigold).",
+      "Prepare a clean space for Maa Mangala with jhoti chita and floral garlands.",
+      "Offer khuda bhaja (roasted broken rice with jaggery/coconut), fruits, and lamps.",
+      "Read or listen to the Ta'apoi katha in the evening and share prasad with family."
+    ],
+    "checklist": [
+      "Fresh flowers for garlands",
+      "Broken rice (khuda), coconut, and jaggery",
+      "Diya, incense, and sindoor",
+      "Khudurukuni Osha book or audio"
+    ],
+    "food_ideas": [
+      {
+        "name": "Khuda Bhaja & Liya",
+        "note": "Roasted broken rice and puffed paddy mixed with jaggery and coconut."
+      },
+      {
+        "name": "Manda Pitha",
+        "note": "Offered on the final Sunday of the osha."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 21
+  },
+  {
+    "slug": "janmashtami",
+    "name_en": "Janmashtami",
+    "name_or": "ଜନ୍ମାଷ୍ଟମୀ",
+    "start_date": "2026-09-04",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "Welcoming baby Krishna at midnight with butter, flutes, bhajans, and sweet prasad.",
+    "explanation": "Janmashtami celebrates the midnight birth of Lord Krishna. Odia homes keep a quiet fast through the day, decorate the shrine with tulsi and flowers, prepare dishes Krishna loves — fresh butter, chhena, and nadia kora — and welcome midnight with soft devotional songs.",
+    "steps": [
+      "Clean the altar and adorn Bal Gopal or Lord Krishna with fresh flowers and tulsi.",
+      "Observe a light fast during the day if you wish.",
+      "Prepare sweet prasad with milk, butter, chhena, or coconut.",
+      "At midnight (or evening if keeping it simple), light a lamp, sing a Krishna bhajan, and share prasad."
+    ],
+    "checklist": [
+      "Tulsi leaves and yellow/white flowers",
+      "Fresh butter, milk, or chhena",
+      "Diya, incense, and camphor",
+      "Fruits and dry fruits for prasad"
+    ],
+    "food_ideas": [
+      {
+        "name": "Nadia Kora & Makhan Misri",
+        "note": "Sweet caramelised coconut and fresh butter with rock sugar."
+      },
+      {
+        "name": "Khiri & Pitha",
+        "note": "Creamy rice pudding offered at midnight puja."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 22
+  },
+  {
+    "slug": "satapuri-amabasya",
+    "name_en": "Satapuri Amabasya",
+    "name_or": "ସପ୍ତପୁରୀ ଅମାବାସ୍ୟା",
+    "start_date": "2026-09-10",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "An intimate Odia festival of stuffed seven-grain pithas and ancestral remembrance.",
+    "explanation": "Also called Saptapuri Amabasya, this day is celebrated both at Puri Srimandir — where special giant Saptapuri pithas are offered to Lord Jagannath — and in Odia households, where savoury and sweet pithas stuffed with lentils, coconut, and jaggery are prepared and shared.",
+    "steps": [
+      "Bathe early and offer a quiet prayer of gratitude for ancestors and family.",
+      "Prepare stuffed pithas (Satapuri or Manda Pitha) in the morning.",
+      "Offer the first portion at the home shrine before sharing with everyone."
+    ],
+    "checklist": [
+      "Rice flour or wheat flour",
+      "Coconut, jaggery, and chana dal for filling",
+      "Ghee or oil for cooking",
+      "Diya, incense, and flowers"
+    ],
+    "food_ideas": [
+      {
+        "name": "Satapuri Pitha",
+        "note": "Delicate layered or stuffed sweet pithas filled with coconut, jaggery, and cardamom."
+      },
+      {
+        "name": "Dalma",
+        "note": "A grounding vegetarian side."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 23
+  },
+  {
+    "slug": "ganesh-puja",
+    "name_en": "Ganesh Puja",
+    "name_or": "ଗଣେଶ ପୂଜା",
+    "start_date": "2026-09-14",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "Invoking Lord Ganesha for clear beginnings, patience, and joy in study and work.",
+    "explanation": "Ganesh Chaturthi is celebrated with warmth across Odisha — especially by students, young professionals, and families starting new chapters. Dub grass, red hibiscus, laddus, and modaks are offered to Bappa with prayers for steady wisdom and gentle obstacles.",
+    "steps": [
+      "Clean the puja corner and place an idol or picture of Lord Ganesha.",
+      "Offer dub grass (durva), red flowers, and a ghee lamp.",
+      "Offer modaks, laddus, or fruits and recite a short Ganesh Vandana.",
+      "Share prasad with family, friends, or roommates."
+    ],
+    "checklist": [
+      "Dub grass (durva) and red hibiscus flowers",
+      "Modak, besan laddu, or fresh fruits",
+      "Sandalwood paste, diya, and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Modak & Rasi Ladu",
+        "note": "Sweet coconut-jaggery dumplings and sesame laddus."
+      },
+      {
+        "name": "Khechedi & Dalma",
+        "note": "Simple festive lunch."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 24
+  },
+  {
+    "slug": "nuakhai",
+    "name_en": "Nuakhai",
+    "name_or": "ନୂଆଖାଇ",
+    "start_date": "2026-09-15",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "Western Odisha's beloved harvest festival — offering the season's first rice together and greeting elders with Nuakhai Juhar.",
+    "explanation": "Nuakhai (literally \"eating the new\") is the soul of Western Odisha and celebrated warmly by Odias everywhere. Families gather to offer Nabanna — newly harvested rice — to Maa Samaleswari and their home deity at the auspicious lagna, then share a joyful meal of pithas and curries, greeting elders with a heartfelt \"Nuakhai Juhar.\"",
+    "steps": [
+      "Clean the home and prepare Nabanna (new rice mixed with milk, jaggery, or curd).",
+      "Offer Nabanna and pithas to Maa Samaleswari and the family deity at the morning auspicious hour.",
+      "Everyone eats the new rice together as a family.",
+      "Offer 'Nuakhai Juhar' to elders, touch their feet (or call them if abroad), and spend the afternoon together."
+    ],
+    "checklist": [
+      "New harvest rice (or soaked raw rice) for Nabanna",
+      "Fresh flowers, diya, and incense",
+      "Ingredients for Arisa, Manda, and Kakara Pitha",
+      "Green leafy vegetables and seasonal produce"
+    ],
+    "food_ideas": [
+      {
+        "name": "Nabanna & Khiri",
+        "note": "The season's first rice offered with milk and jaggery."
+      },
+      {
+        "name": "Arisa & Kakara Pitha",
+        "note": "Crisp golden jaggery rice pithas."
+      },
+      {
+        "name": "Sarasatia & Bhaja",
+        "note": "Traditional Western Odisha festive delicacies."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 25
+  },
+  {
+    "slug": "vishwakarma-puja",
+    "name_en": "Vishwakarma Puja",
+    "name_or": "ବିଶ୍ୱକର୍ମା ପୂଜା",
+    "start_date": "2026-09-17",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Monsoon & Shravana",
+    "one_line_meaning": "Blessing the tools, laptops, kitchens, and craft that sustain our daily work.",
+    "explanation": "Dedicated to Lord Vishwakarma, the divine architect and craftsman, this day invites us to pause and thank the tools we rely on every day — from artisans' instruments and vehicles to laptops, notebooks, and kitchen tools.",
+    "steps": [
+      "Wipe clean your work desk, laptop, car, or everyday tools with care.",
+      "Place a small flower or sandalwood dot on them in quiet gratitude.",
+      "Light a lamp, offer a simple sweet or fruit, and wish for honest, fulfilling work ahead."
+    ],
+    "checklist": [
+      "Fresh flowers (marigold)",
+      "Sandalwood paste or tilak",
+      "Simple sweets or fruits for prasad",
+      "Diya and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Boondi & Laddus",
+        "note": "Traditional prasad shared with colleagues and family."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 26
+  },
+  {
+    "slug": "dwitiya-osha",
+    "name_en": "Dwitiya Osha",
+    "name_or": "ଦ୍ୱିତୀୟା ଓଷା",
+    "start_date": "2026-10-03",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Autumn & Sharada",
+    "one_line_meaning": "A mother's fast for her children's wellbeing, known for the comforting Ghanta Tarkari.",
+    "explanation": "Also called Dutibahana Osha, Dwitiya Osha is observed by Odia mothers who fast and pray for the long life, strength, and happiness of their children. The day is famous for Ghanta Tarkari — a rich, soulful medley of 21 (or as many as you have) seasonal vegetables and pulses cooked together.",
+    "steps": [
+      "Bathe early and prepare the puja space with flowers, sprouts, and fruits.",
+      "Keep a peaceful fast during the day and read or listen to the Dutibahana Osha story.",
+      "Cook Ghanta Tarkari with mixed seasonal vegetables, soaked pulses, and grated coconut.",
+      "Offer bhoga in the evening and share the warm meal with the family."
+    ],
+    "checklist": [
+      "Mixed seasonal vegetables and soaked pulses",
+      "Fresh grated coconut and ginger",
+      "Fruits, flowers, diya, and incense",
+      "Dwitiya Osha book or audio"
+    ],
+    "food_ideas": [
+      {
+        "name": "Ghanta Tarkari",
+        "note": "A deeply comforting Odia mixed-vegetable and lentil curry — the heart of Dwitiya Osha."
+      },
+      {
+        "name": "Pitha & Fruits",
+        "note": "Light prasad offered during puja."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 27
+  },
+  {
+    "slug": "mahalaya",
+    "name_en": "Mahalaya",
+    "name_or": "ମହାଳୟା",
+    "start_date": "2026-10-10",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Autumn & Sharada",
+    "one_line_meaning": "Remembering ancestors with gratitude and welcoming the gentle arrival of Devi Paksha.",
+    "explanation": "Mahalaya marks the close of Pitru Paksha — a fortnight of remembering those who came before us — and heralds the arrival of Maa Durga. In the quiet pre-dawn hours, families offer water (tarpana) in memory of ancestors and listen to sacred chants welcoming autumn's festive season.",
+    "steps": [
+      "Wake early in the quiet morning and remember departed elders with gratitude.",
+      "Offer water (tarpana) or light a simple lamp in their memory.",
+      "Listen to Mahishasura Mardini or gentle Devi stotrams as Devi Paksha begins."
+    ],
+    "checklist": [
+      "Clean brass vessel for water offering",
+      "Black sesame seeds (if doing tarpana)",
+      "White flowers, diya, and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Simple Sattvic Meal",
+        "note": "Humble vegetarian rice, dal, and seasonal vegetables cooked without onion or garlic."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 28
+  },
+  {
+    "slug": "maha-ashtami",
+    "name_en": "Maha Ashtami",
+    "name_or": "ମହା ଅଷ୍ଟମୀ",
+    "start_date": "2026-10-19",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Autumn & Sharada",
+    "one_line_meaning": "The radiant peak of Durga Puja — offering pushpanjali, lighting lamps, and honouring Maa Durga's strength.",
+    "explanation": "Maha Ashtami is the most spiritually vibrant day of Sharadiya Durga Puja. Families dress in new autumn clothes, offer morning pushpanjali (floral prayers) to Maa Durga, and gather for warm vegetarian bhoga and evening sandhi puja lamps.",
+    "steps": [
+      "Bathe early and wear clean festive clothes.",
+      "Offer morning pushpanjali with red hibiscus or lotus flowers at home or a local puja pandal.",
+      "Enjoy a comforting vegetarian bhoga lunch with family.",
+      "Light lamps at twilight for Sandhi Puja."
+    ],
+    "checklist": [
+      "Red hibiscus or marigold flowers",
+      "Ghee diyas and incense",
+      "Fruits and sweets for bhoga",
+      "Festive attire"
+    ],
+    "food_ideas": [
+      {
+        "name": "Khechedi, Dalma & Tomato Khatta",
+        "note": "The quintessential Durga Puja bhoga plate."
+      },
+      {
+        "name": "Chhena Gaja & Rasagola",
+        "note": "Sweet prasad shared after pushpanjali."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 29
+  },
+  {
+    "slug": "dasahara",
+    "name_en": "Dasahara",
+    "name_or": "ଦଶହରା",
+    "start_date": "2026-10-21",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Autumn & Sharada",
+    "one_line_meaning": "Vijayadashami — celebrating goodness, courage, and warm greetings of Subha Bijaya.",
+    "explanation": "Dasahara (Vijayadashami) closes Durga Puja with gratitude and warmth. Families bid a tender farewell to Maa Durga, exchange \"Subha Bijaya\" greetings, touch elders' feet for blessings, and share plates of sweets and savoury snacks with neighbours and friends.",
+    "steps": [
+      "Offer a final morning prayer of thanks to Maa Durga.",
+      "Greet elders with 'Subha Bijaya' and seek their blessings (or call family far away).",
+      "Share sweets and evening snacks with friends and neighbours."
+    ],
+    "checklist": [
+      "Sweets for guests and family",
+      "Flowers, diya, and incense",
+      "Sindoor for elders' blessings"
+    ],
+    "food_ideas": [
+      {
+        "name": "Chhena Poda & Rasagola",
+        "note": "Shared with every 'Subha Bijaya' greeting."
+      },
+      {
+        "name": "Dahibara Aloo Dum",
+        "note": "A festive evening favourite across Odisha."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 30
+  },
+  {
+    "slug": "kumar-purnima-lakshmi-puja",
+    "name_en": "Kumar Purnima & Lakshmi Puja",
+    "name_or": "କୁମାର ପୂର୍ଣ୍ଣିମା ଓ ଲକ୍ଷ୍ମୀ ପୂଜା",
+    "start_date": "2026-10-25",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Autumn & Sharada",
+    "one_line_meaning": "Worshipping the autumn full moon and Maa Gajalakshmi with Chanda Chakata, songs, and glowing lamps.",
+    "explanation": "Under the brightest full moon of autumn, Odisha celebrates both Kumar Purnima and Gajalakshmi Puja. Young women wake before dawn to offer puffed rice (khai) to the rising sun, and in the evening everyone gathers under the moonlight to mould sweet Chanda Chakata (shaped like a half-moon) and welcome Maa Lakshmi with rows of lamps.",
+    "steps": [
+      "At sunrise, offer khai (puffed paddy) and seven fruits facing the morning sun.",
+      "In the evening, clean the home, draw jhoti chita, and light lamps for Maa Gajalakshmi.",
+      "Mix puffed paddy, grated coconut, ripe banana, chhena, jaggery, and cardamom to shape Chanda Chakata.",
+      "Offer it under the full moon and play traditional games like Puchi or cards with family."
+    ],
+    "checklist": [
+      "Puffed paddy (khai / lia)",
+      "Ripe banana, grated coconut, chhena, and jaggery",
+      "Fresh flowers and rice paste for jhoti",
+      "Earthen lamps and incense"
+    ],
+    "food_ideas": [
+      {
+        "name": "Chanda Chakata",
+        "note": "Moon-shaped sweet mixture of khai, banana, coconut, chhena, and jaggery offered to the full moon."
+      },
+      {
+        "name": "Manda & Kakara Pitha",
+        "note": "Evening offerings for Maa Lakshmi."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 31
+  },
+  {
+    "slug": "dhanteras",
+    "name_en": "Dhanteras",
+    "name_or": "ଧନତେରସ୍",
+    "start_date": "2026-11-07",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Kartika",
+    "one_line_meaning": "Welcoming health, warmth, and abundance as the lamps of Diwali begin to glow.",
+    "explanation": "Dhanteras opens the Diwali season, honouring Lord Dhanvantari (the guardian of health) and Maa Lakshmi. Families tidy their homes, bring home a small meaningful utensil or brass lamp, and light a lamp at the doorstep in the evening for wellbeing and protection.",
+    "steps": [
+      "Tidy and brighten the entrance of your home.",
+      "Light an earthen diya facing south at dusk (Yama Deepam) for family health.",
+      "Offer a short prayer to Maa Lakshmi and Lord Dhanvantari with a sweet."
+    ],
+    "checklist": [
+      "Earthen diyas and oil/ghee",
+      "A small brass item, steel utensil, or coriander seeds (dhania)",
+      "Flowers and sweets"
+    ],
+    "food_ideas": [
+      {
+        "name": "Kheer & Dry-Fruit Sweets",
+        "note": "Simple sweet prasad for the evening lamp lighting."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 32
+  },
+  {
+    "slug": "diwali-kali-puja",
+    "name_en": "Diwali & Kali Puja",
+    "name_or": "ଦୀପାବଳି ଓ କାଳୀ ପୂଜା",
+    "start_date": "2026-11-08",
+    "end_date": null,
+    "abroad_start_date": null,
+    "abroad_end_date": null,
+    "recurrence_weekday": null,
+    "recurrence_note": null,
+    "season": "Kartika",
+    "one_line_meaning": "Lighting rows of diyas, calling upon ancestors with Badabadua Daka, and honouring Maa Kali.",
+    "explanation": "In Odisha, Diwali holds a deeply moving tradition: Badabadua Daka. At dusk, families hold bundles of burning jute sticks (kaunria kathi) toward the sky, chanting \"Badabadua ho, andhara re asa, alua re jaa\" — inviting departed ancestors in warmth and guiding them back in light — before lighting rows of diyas for Maa Lakshmi and Maa Kali.",
+    "steps": [
+      "Clean the home, draw jhoti chita at the entrance, and arrange earthen diyas.",
+      "At dusk, perform Badabadua Daka with kaunria sticks (or hold a lit diya gently outdoors if abroad), thanking ancestors.",
+      "Light diyas along doorways and windows, and offer prayers to Maa Lakshmi and Maa Kali.",
+      "Share homemade sweets, pithas, and a warm family dinner."
+    ],
+    "checklist": [
+      "Kaunria sticks (jute sticks) for Badabadua Daka",
+      "Earthen diyas, cotton wicks, and sesame/mustard oil",
+      "Rice paste for jhoti chita",
+      "Flowers, incense, and festive sweets"
+    ],
+    "food_ideas": [
+      {
+        "name": "Arisa Pitha & Kakara",
+        "note": "Golden festive pithas made across Odia homes for Diwali."
+      },
+      {
+        "name": "Khechedi & Dalma",
+        "note": "Warm vegetarian dinner shared after evening puja."
+      }
+    ],
+    "family_reviewed": false,
+    "sort_order": 33
+  }
+]

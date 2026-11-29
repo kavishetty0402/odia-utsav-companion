@@ -83,3 +83,29 @@ export function parseFestivalRow(row: {
     sort_order: row.sort_order,
   };
 }
+
+export function formatFestivalsSeedJson(festivals: Festival[]): string {
+  const ordered = [...festivals].sort(
+    (a, b) => a.sort_order - b.sort_order || a.slug.localeCompare(b.slug),
+  );
+  const records = ordered.map((f) => ({
+    slug: f.slug,
+    name_en: f.name_en,
+    name_or: f.name_or,
+    start_date: f.start_date,
+    end_date: f.end_date,
+    abroad_start_date: f.abroad_start_date,
+    abroad_end_date: f.abroad_end_date,
+    recurrence_weekday: f.recurrence_weekday,
+    recurrence_note: f.recurrence_note,
+    season: f.season,
+    one_line_meaning: f.one_line_meaning,
+    explanation: f.explanation,
+    steps: f.steps,
+    checklist: f.checklist,
+    food_ideas: f.food_ideas,
+    family_reviewed: f.family_reviewed,
+    sort_order: f.sort_order,
+  }));
+  return `${JSON.stringify(records, null, 2)}\n`;
+}

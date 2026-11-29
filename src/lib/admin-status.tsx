@@ -23,7 +23,9 @@ export function AdminStatusProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let active = true;
     let receivedEvent = false;
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((event, session) => {
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((event, session) => {
       receivedEvent = true;
       setUserId(session?.user.id ?? null);
       setSessionReady(true);
@@ -50,13 +52,15 @@ export function AdminStatusProvider({ children }: { children: ReactNode }) {
   });
 
   return (
-    <AdminStatusContext.Provider value={{
-      sessionReady,
-      hasSession: Boolean(userId),
-      isAdmin: Boolean(userId) && adminQuery.data?.isAdmin === true && !adminQuery.isError,
-      checkingAccess: Boolean(userId) && adminQuery.isPending,
-      email: userId ? adminQuery.data?.email ?? null : null,
-    }}>
+    <AdminStatusContext.Provider
+      value={{
+        sessionReady,
+        hasSession: Boolean(userId),
+        isAdmin: Boolean(userId) && adminQuery.data?.isAdmin === true && !adminQuery.isError,
+        checkingAccess: Boolean(userId) && adminQuery.isPending,
+        email: userId ? (adminQuery.data?.email ?? null) : null,
+      }}
+    >
       {children}
     </AdminStatusContext.Provider>
   );

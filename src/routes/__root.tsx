@@ -87,7 +87,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Tera Parba — Odia Pujas & Festivals" },
       {
         name: "description",
-        content: "A calm, warm mobile guide to Odia pujas, festivals, pithas, and family traditions.",
+        content:
+          "A calm, warm mobile guide to Odia pujas, festivals, pithas, and family traditions.",
       },
       { name: "theme-color", content: "#211915" },
       { name: "apple-mobile-web-app-capable", content: "yes" },
@@ -96,7 +97,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:title", content: "Tera Parba — Odia Pujas & Festivals" },
       {
         property: "og:description",
-        content: "A calm, warm mobile guide to Odia pujas, festivals, pithas, and family traditions.",
+        content:
+          "A calm, warm mobile guide to Odia pujas, festivals, pithas, and family traditions.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -143,13 +145,13 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <AdminStatusProvider>
-      <AppPreferencesProvider>
-        <SplashScreen />
-        <AppShell>
-          <Outlet />
-        </AppShell>
-        <Toaster position="top-center" />
-      </AppPreferencesProvider>
+        <AppPreferencesProvider>
+          <SplashScreen />
+          <AppShell>
+            <Outlet />
+          </AppShell>
+          <Toaster position="top-center" />
+        </AppPreferencesProvider>
       </AdminStatusProvider>
     </QueryClientProvider>
   );
@@ -160,9 +162,19 @@ function AppShell({ children }: { children: ReactNode }) {
   const pathname = useRouterState({ select: (s) => s.location.pathname });
 
   const navItems = [
-    { to: "/" as const, label: "Parba", icon: Calendar, active: pathname === "/" || pathname.startsWith("/festival/") },
+    {
+      to: "/" as const,
+      label: "Parba",
+      icon: Calendar,
+      active: pathname === "/" || pathname.startsWith("/festival/"),
+    },
     { to: "/journey" as const, label: "Journey", icon: Flame, active: pathname === "/journey" },
-    { to: "/reminders" as const, label: "Reminders", icon: Bell, active: pathname === "/reminders" },
+    {
+      to: "/reminders" as const,
+      label: "Reminders",
+      icon: Bell,
+      active: pathname === "/reminders",
+    },
   ];
 
   return (
@@ -212,9 +224,7 @@ function AppShell({ children }: { children: ReactNode }) {
                 key={item.to}
                 to={item.to}
                 className={`flex flex-col items-center gap-1 rounded-xl py-1.5 text-xs font-medium transition-colors ${
-                  item.active
-                    ? "text-primary"
-                    : "text-muted-foreground hover:text-foreground"
+                  item.active ? "text-primary" : "text-muted-foreground hover:text-foreground"
                 }`}
               >
                 <Icon className="h-5 w-5" strokeWidth={item.active ? 2.1 : 1.7} />

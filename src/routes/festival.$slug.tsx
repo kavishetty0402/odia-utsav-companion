@@ -1,14 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { queryOptions, useSuspenseQuery } from "@tanstack/react-query";
 import { useState } from "react";
-import {
-  ArrowLeft,
-  CalendarPlus,
-  Check,
-  Flame,
-  MessageCircle,
-  Music,
-} from "lucide-react";
+import { ArrowLeft, CalendarPlus, Check, Flame, MessageCircle, Music } from "lucide-react";
 import { getFestivalBySlug } from "@/lib/festivals.functions";
 import {
   formatFestivalDateRange,
@@ -85,9 +78,7 @@ function FestivalDetailPage() {
   const upcoming = isFestivalUpcoming(festival, todayYmd, effectiveRegion);
   const { start, isAbroadAdjusted } = getEffectiveDates(festival, effectiveRegion);
   const occurrences =
-    festival.recurrence_weekday !== null
-      ? getOccurrenceDates(festival, effectiveRegion)
-      : [];
+    festival.recurrence_weekday !== null ? getOccurrenceDates(festival, effectiveRegion) : [];
 
   const isObserved = observed.includes(festival.slug);
   const checkedIndices = new Set(checklists[festival.slug] ?? []);
@@ -106,7 +97,9 @@ function FestivalDetailPage() {
 
   const handleObserveToggle = () => {
     toggleObserved(festival.slug);
-    toast(isObserved ? "Removed from observed festivals." : `Marked ${festival.name_en} as observed.`);
+    toast(
+      isObserved ? "Removed from observed festivals." : `Marked ${festival.name_en} as observed.`,
+    );
   };
 
   return (
@@ -281,7 +274,9 @@ function FestivalDetailPage() {
                     >
                       {checked && <Check className="h-3.5 w-3.5" />}
                     </span>
-                    <span className={checked ? "text-muted-foreground line-through" : "text-foreground"}>
+                    <span
+                      className={checked ? "text-muted-foreground line-through" : "text-foreground"}
+                    >
                       {item}
                     </span>
                   </button>
@@ -309,8 +304,8 @@ function FestivalDetailPage() {
       )}
 
       <aside className="rounded-2xl bg-secondary/70 p-4 text-sm leading-relaxed text-secondary-foreground">
-        Every Odia family observes this a little differently — some keep a full fast, others light
-        a single lamp or call home. Do what feels gentle and meaningful for your household.
+        Every Odia family observes this a little differently — some keep a full fast, others light a
+        single lamp or call home. Do what feels gentle and meaningful for your household.
       </aside>
 
       <WhatsAppCardDialog

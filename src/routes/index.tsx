@@ -30,12 +30,14 @@ export const Route = createFileRoute("/")({
       { title: "Tera Parba — Odia Pujas & Festivals" },
       {
         name: "description",
-        content: "Upcoming Odia pujas and festivals from the family panji, with warm guides, checklists, and pithas.",
+        content:
+          "Upcoming Odia pujas and festivals from the family panji, with warm guides, checklists, and pithas.",
       },
       { property: "og:title", content: "Tera Parba — Odia Pujas & Festivals" },
       {
         property: "og:description",
-        content: "Upcoming Odia pujas and festivals from the family panji, with warm guides, checklists, and pithas.",
+        content:
+          "Upcoming Odia pujas and festivals from the family panji, with warm guides, checklists, and pithas.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

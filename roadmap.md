@@ -1,5 +1,5 @@
-- [ ] Keep Puja songs external and verify its new-tab behavior.
-- [ ] Remove header admin access and account creation; authorize the second verified admin email.
-- [ ] Show draft status only to signed-in admins.
-- [ ] Shorten search and verify small-phone layout.
-- [ ] Run relevant checks and save changes.
+- [x] Keep Puja songs external and verify its new-tab behavior.
+- [x] Remove header admin access and account creation; authorize the second verified admin email.
+- [x] Show draft status only to signed-in admins.
+- [x] Shorten search and verify small-phone layout.
+- [x] Run relevant checks and save changes.

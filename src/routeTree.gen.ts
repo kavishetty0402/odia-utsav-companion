@@ -10,33 +10,102 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as JourneyRouteImport } from './routes/journey'
+import { Route as RemindersRouteImport } from './routes/reminders'
+import { Route as FestivalSlugRouteImport } from './routes/festival.$slug'
+import { Route as ApiPublicCalendarRouteImport } from './routes/api/public/calendar'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JourneyRoute = JourneyRouteImport.update({
+  id: '/journey',
+  path: '/journey',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RemindersRoute = RemindersRouteImport.update({
+  id: '/reminders',
+  path: '/reminders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FestivalSlugRoute = FestivalSlugRouteImport.update({
+  id: '/festival/$slug',
+  path: '/festival/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicCalendarRoute = ApiPublicCalendarRouteImport.update({
+  id: '/api/public/calendar',
+  path: '/api/public/calendar',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/journey': typeof JourneyRoute
+  '/reminders': typeof RemindersRoute
+  '/festival/$slug': typeof FestivalSlugRoute
+  '/api/public/calendar': typeof ApiPublicCalendarRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/journey': typeof JourneyRoute
+  '/reminders': typeof RemindersRoute
+  '/festival/$slug': typeof FestivalSlugRoute
+  '/api/public/calendar': typeof ApiPublicCalendarRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/journey': typeof JourneyRoute
+  '/reminders': typeof RemindersRoute
+  '/festival/$slug': typeof FestivalSlugRoute
+  '/api/public/calendar': typeof ApiPublicCalendarRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/journey'
+    | '/reminders'
+    | '/festival/$slug'
+    | '/api/public/calendar'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/admin'
+    | '/journey'
+    | '/reminders'
+    | '/festival/$slug'
+    | '/api/public/calendar'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/journey'
+    | '/reminders'
+    | '/festival/$slug'
+    | '/api/public/calendar'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  JourneyRoute: typeof JourneyRoute
+  RemindersRoute: typeof RemindersRoute
+  FestivalSlugRoute: typeof FestivalSlugRoute
+  ApiPublicCalendarRoute: typeof ApiPublicCalendarRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +117,51 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/journey': {
+      id: '/journey'
+      path: '/journey'
+      fullPath: '/journey'
+      preLoaderRoute: typeof JourneyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reminders': {
+      id: '/reminders'
+      path: '/reminders'
+      fullPath: '/reminders'
+      preLoaderRoute: typeof RemindersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/festival/$slug': {
+      id: '/festival/$slug'
+      path: '/festival/$slug'
+      fullPath: '/festival/$slug'
+      preLoaderRoute: typeof FestivalSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/calendar': {
+      id: '/api/public/calendar'
+      path: '/api/public/calendar'
+      fullPath: '/api/public/calendar'
+      preLoaderRoute: typeof ApiPublicCalendarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  JourneyRoute: JourneyRoute,
+  RemindersRoute: RemindersRoute,
+  FestivalSlugRoute: FestivalSlugRoute,
+  ApiPublicCalendarRoute: ApiPublicCalendarRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

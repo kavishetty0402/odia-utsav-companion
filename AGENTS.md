@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Use the shared AdminStatusProvider for session state and identity-scoped server-validated admin queries; one auth subscriber prevents stale privileges across account changes.
+- Keep draft visibility in canShowDraft so the home list and festival detail share the same tested access rule.

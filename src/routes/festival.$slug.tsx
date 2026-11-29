@@ -25,6 +25,8 @@ import { Button, buttonVariants } from "@/components/ui/button";
 import { JhotiDivider } from "@/components/JhotiDivider";
 import { WhatsAppCardDialog } from "@/components/WhatsAppCardDialog";
 import { toast } from "sonner";
+import { useAdminStatus } from "@/lib/admin-status";
+import { canShowDraft } from "@/lib/draft-visibility";
 
 const festivalQueryOptions = (slug: string) =>
   queryOptions({
@@ -64,6 +66,7 @@ export const Route = createFileRoute("/festival/$slug")({
 });
 
 function FestivalDetailPage() {
+  const { isAdmin } = useAdminStatus();
   const { slug } = Route.useParams();
   const { data: festival } = useSuspenseQuery(festivalQueryOptions(slug));
   const { region } = useAppPreferences();
@@ -121,7 +124,7 @@ function FestivalDetailPage() {
           <span className="text-xs font-medium tracking-wider uppercase text-primary">
             {festival.season}
           </span>
-          {!festival.family_reviewed && (
+          {canShowDraft(isAdmin, festival.family_reviewed) && (
             <span className="rounded-full bg-muted px-2.5 py-0.5 text-[11px] font-medium text-muted-foreground">
               Draft · not yet reviewed by family
             </span>

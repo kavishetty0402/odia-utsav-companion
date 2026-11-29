@@ -10,14 +10,14 @@ import {
   type ErrorComponentProps,
 } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
-import { Bell, Calendar, Flame, Moon, Settings2, Sun } from "lucide-react";
+import { Bell, Calendar, Flame, Moon, Sun } from "lucide-react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
 import { AppPreferencesProvider, useAppPreferences } from "@/lib/app-preferences";
 import { SplashScreen } from "@/components/SplashScreen";
-import { supabase } from "@/integrations/supabase/client";
+import { AdminStatusProvider } from "@/lib/admin-status";
 
 function NotFoundComponent() {
   return (
@@ -139,21 +139,10 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
-  const router = useRouter();
-
-  useEffect(() => {
-    const {
-      data: { subscription },
-    } = supabase.auth.onAuthStateChange((event) => {
-      if (event !== "SIGNED_IN" && event !== "SIGNED_OUT" && event !== "USER_UPDATED") return;
-      router.invalidate();
-      if (event !== "SIGNED_OUT") queryClient.invalidateQueries();
-    });
-    return () => subscription.unsubscribe();
-  }, [queryClient, router]);
 
   return (
     <QueryClientProvider client={queryClient}>
+      <AdminStatusProvider>
       <AppPreferencesProvider>
         <SplashScreen />
         <AppShell>
@@ -161,6 +150,7 @@ function RootComponent() {
         </AppShell>
         <Toaster position="top-center" />
       </AppPreferencesProvider>
+      </AdminStatusProvider>
     </QueryClientProvider>
   );
 }
@@ -204,17 +194,6 @@ function AppShell({ children }: { children: ReactNode }) {
             >
               {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
             </button>
-            <Link
-              to="/admin"
-              aria-label="Admin"
-              className={`grid h-9 w-9 place-items-center rounded-full transition-colors ${
-                pathname === "/admin"
-                  ? "bg-secondary text-primary"
-                  : "text-muted-foreground hover:bg-secondary hover:text-foreground"
-              }`}
-            >
-              <Settings2 className="h-4 w-4" />
-            </Link>
           </div>
         </div>
       </header>

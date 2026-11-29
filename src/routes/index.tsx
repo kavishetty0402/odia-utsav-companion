@@ -14,6 +14,8 @@ import { useAppPreferences } from "@/lib/app-preferences";
 import { useLocalProgress } from "@/lib/local-progress";
 import { JhotiDivider } from "@/components/JhotiDivider";
 import jagannathSplash from "@/assets/jagannath-eyes-splash.png.asset.json";
+import { useAdminStatus } from "@/lib/admin-status";
+import { canShowDraft } from "@/lib/draft-visibility";
 
 const festivalsQueryOptions = queryOptions({
   queryKey: ["festivals"],
@@ -43,6 +45,7 @@ export const Route = createFileRoute("/")({
 });
 
 function HomePage() {
+  const { isAdmin } = useAdminStatus();
   const { data: festivals } = useSuspenseQuery(festivalsQueryOptions);
   const { region, setRegion } = useAppPreferences();
   const { observed } = useLocalProgress();
@@ -153,7 +156,7 @@ function HomePage() {
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
-          placeholder="Search in English or ଓଡ଼ିଆ (e.g. Raja, ପ୍ରଥମାଷ୍ଟମୀ, pitha)..."
+          placeholder="Search English / ଓଡ଼ିଆ"
           aria-label="Search festivals in English or Odia"
           className="w-full rounded-xl border border-input bg-card py-2.5 pl-10 pr-9 text-sm text-foreground placeholder:text-muted-foreground focus:border-primary focus:outline-none"
         />
@@ -198,7 +201,7 @@ function HomePage() {
                           <span className="font-display text-base font-medium text-foreground">
                             {festival.name_en}
                           </span>
-                          {!festival.family_reviewed && (
+                          {canShowDraft(isAdmin, festival.family_reviewed) && (
                             <span className="rounded-full bg-muted px-2 py-0.5 text-[10px] font-medium tracking-wide uppercase text-muted-foreground">
                               draft
                             </span>
@@ -260,7 +263,7 @@ function HomePage() {
                           <span className="font-display text-base font-medium text-foreground">
                             {festival.name_en}
                           </span>
-                          {!festival.family_reviewed && (
+                          {canShowDraft(isAdmin, festival.family_reviewed) && (
                             <span className="rounded-full bg-muted px-2 py-0.5 text-[10px] font-medium tracking-wide uppercase text-muted-foreground">
                               draft
                             </span>

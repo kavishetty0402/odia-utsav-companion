@@ -116,6 +116,7 @@ export type Database = {
         }
         Returns: boolean
       }
+      is_family_admin_email: { Args: { candidate: string }; Returns: boolean }
     }
     Enums: {
       app_role: "admin" | "user"

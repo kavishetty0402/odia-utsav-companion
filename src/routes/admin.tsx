@@ -1,13 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { useServerFn } from "@tanstack/react-start";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { CheckCircle2, LogOut, Pencil, Plus, ShieldAlert } from "lucide-react";
 import { LovableMark } from "@lovable.dev/cloud-auth-js/react";
 import { supabase } from "@/integrations/supabase/client";
 import { lovable } from "@/integrations/lovable/index";
 import {
-  checkIsAdmin,
   deleteFestival,
   listFestivals,
   upsertFestival,
@@ -18,6 +17,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { AdminFestivalEditor, type FestivalFormValues } from "@/components/AdminFestivalEditor";
 import { toast } from "sonner";
+import { useAdminStatus } from "@/lib/admin-status";
 
 export const Route = createFileRoute("/admin")({
   head: () => ({
@@ -36,13 +36,10 @@ export const Route = createFileRoute("/admin")({
 
 function AdminPage() {
   const queryClient = useQueryClient();
-  const runCheckAdmin = useServerFn(checkIsAdmin);
   const runUpsert = useServerFn(upsertFestival);
   const runDelete = useServerFn(deleteFestival);
 
-  const [sessionReady, setSessionReady] = useState(false);
-  const [hasSession, setHasSession] = useState(false);
-  const [authMode, setAuthMode] = useState<"signin" | "signup">("signin");
+  const { sessionReady, hasSession, isAdmin, checkingAccess, email: signedInEmail } = useAdminStatus();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [authLoading, setAuthLoading] = useState(false);
@@ -51,50 +48,22 @@ function AdminPage() {
   const [saving, setSaving] = useState(false);
   const [filter, setFilter] = useState<"all" | "draft" | "reviewed">("all");
 
-  useEffect(() => {
-    supabase.auth.getSession().then(({ data }) => {
-      setHasSession(Boolean(data.session));
-      setSessionReady(true);
-    });
-    const { data: sub } = supabase.auth.onAuthStateChange((_event, session) => {
-      setHasSession(Boolean(session));
-      setSessionReady(true);
-    });
-    return () => sub.subscription.unsubscribe();
-  }, []);
-
-  const adminQuery = useQuery({
-    queryKey: ["admin-status"],
-    queryFn: () => runCheckAdmin(),
-    enabled: hasSession,
-  });
-
   const festivalsQuery = useQuery({
     queryKey: ["festivals"],
     queryFn: () => listFestivals(),
-    enabled: Boolean(adminQuery.data?.isAdmin),
+    enabled: isAdmin,
   });
 
   const handleEmailAuth = async (e: React.FormEvent) => {
     e.preventDefault();
     setAuthLoading(true);
     try {
-      if (authMode === "signup") {
-        const { error } = await supabase.auth.signUp({
-          email: email.trim(),
-          password,
-          options: { emailRedirectTo: `${window.location.origin}/admin` },
-        });
-        if (error) throw error;
-        toast("Check your email to confirm your account, then sign in.");
-      } else {
         const { error } = await supabase.auth.signInWithPassword({
           email: email.trim(),
           password,
         });
         if (error) throw error;
         toast("Signed in.");
-      }
     } catch (err) {
       toast(err instanceof Error ? err.message : "Could not sign in.");
     } finally {
@@ -116,6 +85,8 @@ function AdminPage() {
   };
 
   const handleSignOut = async () => {
+    await queryClient.cancelQueries();
+    queryClient.clear();
     await supabase.auth.signOut();
     setEditing(null);
     queryClient.removeQueries({ queryKey: ["admin-status"] });
@@ -226,36 +197,27 @@ function AdminPage() {
               />
             </div>
             <Button type="submit" disabled={authLoading} className="h-10 w-full rounded-xl">
-              {authMode === "signin" ? "Sign in" : "Create account"}
+              Sign in
             </Button>
           </form>
 
-          <button
-            type="button"
-            onClick={() => setAuthMode((m) => (m === "signin" ? "signup" : "signin"))}
-            className="w-full text-center text-xs text-muted-foreground hover:text-foreground"
-          >
-            {authMode === "signin"
-              ? "First time? Create your admin account"
-              : "Already have an account? Sign in"}
-          </button>
         </div>
       </div>
     );
   }
 
-  if (adminQuery.isLoading) {
+  if (checkingAccess) {
     return <p className="py-12 text-center text-sm text-muted-foreground">Checking access...</p>;
   }
 
-  if (!adminQuery.data?.isAdmin) {
+  if (!isAdmin) {
     return (
       <div className="sacred-card space-y-3 p-5 text-center">
         <ShieldAlert className="mx-auto h-8 w-8 text-primary" />
         <h1 className="font-display text-xl font-medium">Admin access required</h1>
         <p className="text-sm text-muted-foreground">
-          Signed in as <strong className="text-foreground">{adminQuery.data?.email}</strong>. Only
-          the family maintainer account can edit panji dates and festival guides.
+          Signed in as <strong className="text-foreground">{signedInEmail}</strong>. Only
+          approved family admins can edit panji dates and festival guides.
         </p>
         <Button variant="outline" onClick={handleSignOut} className="rounded-xl">
           <LogOut className="mr-2 h-4 w-4" />

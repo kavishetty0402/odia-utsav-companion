@@ -9,14 +9,15 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
-import { Bell, Calendar, Flame, Moon, Sun } from "lucide-react";
+import { useEffect, useState, type ReactNode } from "react";
+import { Bell, Calendar, Flame, Moon, Settings, Sun } from "lucide-react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
 import { AppPreferencesProvider, useAppPreferences } from "@/lib/app-preferences";
 import { SplashScreen } from "@/components/SplashScreen";
+import { FirstOpenNamePrompt, NameSettingsDialog } from "@/components/NamePromptModal";
 import { AdminStatusProvider } from "@/lib/admin-status";
 
 function NotFoundComponent() {
@@ -147,6 +148,7 @@ function RootComponent() {
       <AdminStatusProvider>
         <AppPreferencesProvider>
           <SplashScreen />
+          <FirstOpenNamePrompt />
           <AppShell>
             <Outlet />
           </AppShell>
@@ -160,6 +162,7 @@ function RootComponent() {
 function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useAppPreferences();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   const navItems = [
     {
@@ -200,6 +203,14 @@ function AppShell({ children }: { children: ReactNode }) {
           <div className="flex shrink-0 items-center gap-1">
             <button
               type="button"
+              onClick={() => setSettingsOpen(true)}
+              aria-label="Name settings"
+              className="grid h-9 w-9 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
+            >
+              <Settings className="h-4 w-4" />
+            </button>
+            <button
+              type="button"
               onClick={toggleTheme}
               aria-label={theme === "dark" ? "Switch to light mode" : "Switch to dark mode"}
               className="grid h-9 w-9 place-items-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"
@@ -209,6 +220,8 @@ function AppShell({ children }: { children: ReactNode }) {
           </div>
         </div>
       </header>
+
+      <NameSettingsDialog open={settingsOpen} onOpenChange={setSettingsOpen} />
 
       <main className="mx-auto max-w-lg px-4 pb-24 pt-5">{children}</main>
 

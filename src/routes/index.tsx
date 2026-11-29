@@ -49,7 +49,7 @@ export const Route = createFileRoute("/")({
 function HomePage() {
   const { isAdmin } = useAdminStatus();
   const { data: festivals } = useSuspenseQuery(festivalsQueryOptions);
-  const { region, setRegion } = useAppPreferences();
+  const { region, setRegion, userName } = useAppPreferences();
   const { observed } = useLocalProgress();
   const [query, setQuery] = useState("");
 
@@ -83,6 +83,12 @@ function HomePage() {
 
   return (
     <div className="animate-gentle-in space-y-6">
+      {userName && (
+        <p className="font-display text-xl font-medium tracking-tight text-foreground">
+          Hi, {userName}
+        </p>
+      )}
+
       {showRegionToggle && (
         <div className="flex items-center justify-between rounded-xl border border-border bg-card px-3.5 py-2">
           <span className="flex items-center gap-2 text-xs font-medium text-muted-foreground">
